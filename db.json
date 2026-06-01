@@ -1,0 +1,53 @@
+{
+  "users": [
+    {
+      "name": "Aryan",
+      "email": "aryan@gmail.com",
+      "password": "123456",
+      "id": "nI111vWoDZo"
+    },
+    {
+      "name": "hd",
+      "email": "h@gmail.com",
+      "password": "12345678",
+      "id": "vuTyruq6cLI"
+    },
+    {
+      "name": "aryanrajput",
+      "email": "aryanrajput23@gmail.com",
+      "password": "1111111",
+      "id": "9S3ZRE5IAdc"
+    },
+    {
+      "name": "AryanR",
+      "email": "aryanr@gmail.com",
+      "password": "111111",
+      "id": "hQQ-0g9zlBs"
+    },
+    {
+      "name": "rajputr",
+      "email": "rajputr@gmail.com",
+      "password": "123123",
+      "id": "_vupO0LncVI"
+    }
+  ],
+  "blogs": [
+    {
+      "title": "React",
+      "description": "React is a popular open-source JavaScript library developed by Facebook for building fast and interactive user interfaces. It is mainly used for creating single-page applications where data changes dynamically without reloading the page. React allows developers to build reusable UI components, making the code more organized and easier to maintain. It uses a virtual DOM to efficiently update only the parts of the page that change, which improves performance. With features like hooks, state management, and a strong ecosystem, React has become one of the most widely used frontend technologies in modern web development.",
+      "imageUrl": "data:image/png;base64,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",
+      "userId": "aryanr@gmail.com",
+      "createdAt": "5/29/2026, 1:46:23 PM",
+      "id": "NbEt9D5Javo"
+    },
+    {
+      "title": "Artificial Intelligence & Machine learning",
+      "description": "Artificial Intelligence (AI) and Machine Learning (ML) are advanced technologies that enable computers to think, learn, and make decisions like humans. AI focuses on creating intelligent systems that can perform tasks such as speech recognition, image detection, and natural language processing. Machine Learning is a subset of AI that allows systems to learn from data and improve their performance without being explicitly programmed. Today, AI/ML is widely used in applications like recommendation systems, self-driving cars, healthcare diagnosis, fraud detection, and chatbots, making it one of the most powerful and fast-growing fields in technology.",
+      "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRLTlKwl1lZcjd1ojX_zg-gd9CtIrHNUCCP7A&s",
+      "userId": "aryan@gmail.com",
+      "createdAt": "5/29/2026, 1:49:58 PM",
+      "id": "dFaQXF1ogRM"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
